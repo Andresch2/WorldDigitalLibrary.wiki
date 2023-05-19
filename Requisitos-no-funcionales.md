@@ -20,4 +20,4 @@ Atributos de calidad: Rendimiento
 
 Atributos de calidad: Fiabilidad
 
-Todas las operaciones deben ser exitosas.RNF006
+-Todas las operaciones deben ser exitosas.RNF006
